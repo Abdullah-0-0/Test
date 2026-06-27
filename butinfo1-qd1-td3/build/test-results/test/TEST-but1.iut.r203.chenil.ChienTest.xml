@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="but1.iut.r203.chenil.ChienTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-27T08:21:14.243Z" hostname="LAPTOP-9CDQ7NIQ" time="0.07">
+  <properties/>
+  <testcase name="raceInvalide()" classname="but1.iut.r203.chenil.ChienTest" time="0.07"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

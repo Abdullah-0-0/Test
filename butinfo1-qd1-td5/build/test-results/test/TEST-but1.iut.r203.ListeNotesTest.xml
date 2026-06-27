@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="but1.iut.r203.ListeNotesTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-05-27T08:28:51.977Z" hostname="LAPTOP-9CDQ7NIQ" time="0.078">
+  <properties/>
+  <testcase name="nb_occuen1()" classname="but1.iut.r203.ListeNotesTest" time="0.029"/>
+  <testcase name="nb_occuen2()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="nb_occuen3()" classname="but1.iut.r203.ListeNotesTest" time="0.003"/>
+  <testcase name="nb_occuen4()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="nb_occuen5()" classname="but1.iut.r203.ListeNotesTest" time="0.005"/>
+  <testcase name="nb_occuen6()" classname="but1.iut.r203.ListeNotesTest" time="0.003"/>
+  <testcase name="nb_occuen7()" classname="but1.iut.r203.ListeNotesTest" time="0.003"/>
+  <testcase name="nb_occuen8()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="DT1()" classname="but1.iut.r203.ListeNotesTest" time="0.004"/>
+  <testcase name="DT2()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="DT3()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="DT4()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="DT5()" classname="but1.iut.r203.ListeNotesTest" time="0.002"/>
+  <testcase name="DT6()" classname="but1.iut.r203.ListeNotesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
